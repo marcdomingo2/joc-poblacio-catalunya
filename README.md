@@ -1,4 +1,4 @@
-# Població Catalunya — versió 4
+# Població Catalunya
 
 ## Funcionament
 - A cada repte, el programa tria una zona de Catalunya i hi dibuixa una figura aleatòria: cercle, quadrat, rectangle o triangle.
