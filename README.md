@@ -23,5 +23,8 @@ El fitxer `population_idescat_2025.json` ha d'estar a la mateixa carpeta que `in
 - Les cel·les amb població suprimida no tenen un valor publicat i no es compten. Per tant, les respostes poden ser inferiors a la població real, especialment en zones amb moltes cel·les suprimides.
 - El percentatge d'encert es calcula a partir de l'error relatiu: `100 × (1 − |estimació − valor| / valor)`, limitat al rang 0–100.
 
+## Com jugar
+Accediu a: https://marcdomingo2.github.io/joc-poblacio-catalunya/ 
+
 ## Font
 Idescat, *Població de Catalunya georeferenciada a 1 de gener de 2025*.
