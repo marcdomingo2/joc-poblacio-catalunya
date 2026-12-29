@@ -87,21 +87,21 @@ function makePolygonVertices(type, centerLat, centerLon) {
   let areaKm2 = 0;
 
   if (type === 'square') {
-    const side = randomLog(1600, 36000);
+    const side = randomLog(3000, 60000);
     const h = side / 2;
     points = [{x:-h,y:-h},{x:h,y:-h},{x:h,y:h},{x:-h,y:h}];
     description = `Costat: ${(side / 1000).toFixed(1)} km`;
     areaKm2 = side * side / 1e6;
   } else if (type === 'rectangle') {
-    const width = randomLog(1600, 40000);
-    const height = randomLog(1600, 40000);
+    const width = randomLog(3000, 60000);
+    const height = randomLog(3000, 60000);
     const w = width / 2;
     const h = height / 2;
     points = [{x:-w,y:-h},{x:w,y:-h},{x:w,y:h},{x:-w,y:h}];
     description = `Costats: ${(width / 1000).toFixed(1)} × ${(height / 1000).toFixed(1)} km`;
     areaKm2 = width * height / 1e6;
   } else {
-    const side = randomLog(2000, 42000);
+    const side = randomLog(3000, 60000);
     const circumradius = side / Math.sqrt(3);
     points = [0, 1, 2].map(i => {
       const a = -Math.PI / 2 + i * (2 * Math.PI / 3);
@@ -127,7 +127,7 @@ function makeChallengeShape() {
   const type = types[Math.floor(Math.random() * types.length)];
 
   if (type === 'circle') {
-    const radius = randomLog(1000, 24000);
+    const radius = randomLog(2000, 50000);
     return {
       type,
       center: [centerLat, centerLon],
